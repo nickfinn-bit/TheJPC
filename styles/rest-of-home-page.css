@@ -16,6 +16,12 @@
   }
 
 }
+#our-advantages,
+#our-team,
+#our-services,
+#our-results {
+  scroll-margin-top: var(--header-height);
+}
 
 
 
